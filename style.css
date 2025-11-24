@@ -1,0 +1,155 @@
+ * {
+     margin: 0;
+     padding: 0;
+ }
+
+ body {
+     background-image: linear-gradient(45deg, black,grey,#aaa,#eee);
+     font-family: tahoma, arial;
+     height: 100vh;
+     display: flex;
+     justify-content: space-around;
+     align-items: center;
+ }
+
+ .to-do {
+     padding: 20px;
+     background-color: rgb(24, 24, 24);
+     display: flex;
+     flex-direction: column;
+     justify-content: space-around;
+     align-items: center;
+     width: 800px;
+     margin: 20px auto;
+     border-radius: 10px;
+ }
+
+ .to-do .head {
+     width: 100%;
+     padding: 10px 0px;
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+ }
+
+ .to-do .head nav {
+     width: 100%;
+     padding: 10px 0px;
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+ }
+
+ nav h1 {
+     color: white;
+ }
+
+ .field {
+     width: 80%;
+     color: white;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     border-radius: 25px;
+     background-color: transparent;
+     padding: 0px 15px;
+ }
+
+ i {
+     cursor: pointer;
+ }
+
+ i:hover {
+     color: red;
+ }
+
+ input {
+     width: 80%;
+     height: 20px;
+     border: none;
+     border-radius: 25px;
+     padding: 10px 0px;
+     font-size: 20px;
+     background-color: transparent;
+     color: white;
+     text-align: center;
+ }
+
+ ::placeholder {
+     font-size: 20px;
+     text-align: center;
+     color: white;
+ }
+
+ input:focus {
+     outline: none;
+ }
+
+ #content {
+     width: 80%;
+     margin: 5px auto;
+     color: black;
+     display: flex;
+     flex-direction: column;
+     justify-content: space-around;
+     align-items: center;
+     background-color: transparent;
+     padding: 10px 5px;
+ }
+
+ #btn {
+     display: block;
+     padding: 5px 0px;
+     width: 15%;
+     margin: 10px auto;
+     border-radius: 4px;
+     cursor: pointer;
+     font-size: 16px;
+     font-weight: 900;
+     background-color: #0772ca;
+     text-align: center;
+     color: white;
+ }
+
+ @media (max-width:600px) {}
+
+ button:focus {
+     outline: none;
+ }
+
+ #clear {
+     display: block;
+     padding: 5px 0px;
+     width: 15%;
+     margin: 10px auto;
+     border-radius: 4px;
+     cursor: pointer;
+     font-size: 16px;
+     font-weight: 900;
+     background-color: white;
+     text-align: center;
+ }
+
+ .con {
+     width: 80%;
+     background-color: rgba(206, 202, 202, 0.473);
+     text-align: center;
+     font-weight: 900;
+     margin-bottom: 5px;
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     border-radius: 10px;
+     border: 1px solid #444444;
+     text-align: center;
+     padding: 10px 5px;
+
+ }
+
+ .con.done {
+     opacity: 0.5;
+ }
+
+ .notasks {
+     color: #ccc;
+ }
